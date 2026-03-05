@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="MauiBug1.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:MauiBug1"
+    Title="MauiBug1">
+
+    <TabBar>
+        <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+        <ShellContent Title="Page2" ContentTemplate="{DataTemplate local:Page2}" Route="Page2" />
+        <ShellContent Title="Page3" ContentTemplate="{DataTemplate local:Page3}" Route="Page3" />
+        <ShellContent Title="Page4" ContentTemplate="{DataTemplate local:Page4}" Route="Page4" />
+        <ShellContent Title="Page5" ContentTemplate="{DataTemplate local:Page5}" Route="Page5" />
+        <ShellContent Title="Page6" ContentTemplate="{DataTemplate local:Page6}" Route="Page6" />
+        <ShellContent Title="Page7" ContentTemplate="{DataTemplate local:Page7}" Route="Page7" />
+    </TabBar>
+
+</Shell>
