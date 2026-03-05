@@ -74,9 +74,6 @@
 	  <MauiXaml Update="Page4.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
-	  <MauiXaml Update="Page41.xaml">
-	    <Generator>MSBuild:Compile</Generator>
-	  </MauiXaml>
 	  <MauiXaml Update="Page5.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
