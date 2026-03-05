@@ -4,9 +4,6 @@
              x:Class="MauiBug1.Page7"
              Title="Page7">
     <VerticalStackLayout>
-        <Label 
-            Text="Welcome to .NET MAUI!"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
+
     </VerticalStackLayout>
 </ContentPage>

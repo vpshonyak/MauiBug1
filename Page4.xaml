@@ -4,10 +4,6 @@
              x:Class="MauiBug1.Page4"
              Title="Page4">
     <VerticalStackLayout>
-        <Button
-            x:Name="ContinueBtn"
-            Text="Continue" 
-            Clicked="OnContinueClicked"
-            HorizontalOptions="Fill" />
+
     </VerticalStackLayout>
 </ContentPage>
